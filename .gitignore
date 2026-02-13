@@ -1,0 +1,9 @@
+valgrind.log
+gmon.out
+cub3D
+
+.vscode/
+build/
+test/
+
+output.log
